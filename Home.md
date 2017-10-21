@@ -1,1 +1,1 @@
-123
+This is CTF-Wiki's wiki.
