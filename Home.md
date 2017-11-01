@@ -1,1 +1,2 @@
-This is CTF-Wiki's wiki.
+- [Sphinx 注意事项](https://github.com/ctf-wiki/ctf-wiki/wiki/Sphinx-%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A1%B9)
+- [中文排版指南](https://github.com/ctf-wiki/ctf-wiki/wiki/%E4%B8%AD%E6%96%87%E6%8E%92%E7%89%88%E6%8C%87%E5%8D%97)
