@@ -1,0 +1,1 @@
+Copyright &copy; 2016 - 2018 CTF Wiki Team
