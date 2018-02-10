@@ -80,7 +80,8 @@ def bubble_sort(items):
 支持 MathJax。
 
 ```markdown
-$ a + b = c $  # 行内公式（Inline）
+# 行内公式（Inline
+$ a + b = c $
 
 # 行间公式（Display）
 $$
@@ -89,3 +90,51 @@ $$
 ```
 
 **更多支持的插件可见 [Extensions](https://squidfunk.github.io/mkdocs-material/extensions/)。**
+
+## 注意事项
+
+### 嵌套
+
+由于 MkDocs 依赖 Python 的 Markdown 库提供渲染，而 Markdown 库认为默认只支持 4 空格缩进，故在嵌套的情况下，只有 4 空格缩进生效。
+
+列表嵌套
+
+```markdown
+- aaa
+    - bbb
+```
+
+- aaa
+    - bbb
+
+引用嵌套
+
+```markdown
+> 区块引用  
+>> 嵌套引用   
+```
+
+> 区块引用  
+>> 嵌套引用
+
+列表代码块嵌套
+
+```markdown
+- list1
+
+    ```python
+    text1 = "Hello, "
+    text2 = "world!"
+    print text1 + text2
+    ```
+```
+
+- list1
+
+    ```python
+    text1 = "Hello, "
+    text2 = "world!"
+    print text1 + text2
+    ```
+
+更多情况请参考 [嵌套 - Material](https://cyent.github.io/markdown-with-mkdocs-material/syntax/nest_main/)。
