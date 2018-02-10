@@ -1,1 +1,42 @@
-撒
+[Material 主题](https://squidfunk.github.io/mkdocs-material/) 是针对 MdDocs 开发的遵从 Google Material UI 规范的第三方主题。
+
+Material 主题针对项目文档撰写中的特定语法、功能做了渲染优化；可根据客户端浏览器页面尺寸自动缩放，对PC、移动设备都友好；拥有丰富的页面配色，多达 19 种主体配色和 16 种悬停链接文字配色。
+
+## 安装
+
+通过 pip 安装。
+
+```shell
+pip install mkdocs-material
+```
+
+## 插件
+
+### Admonition
+
+Admonition 提供了在文档中添加摘要、提示、警告区块的功能。
+
+使用 `!!!` 标记开启区块。
+
+```markdown
+!!! note
+    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla et euismod
+    nulla. Curabitur feugiat, tortor non consequat finibus, justo purus auctor
+    massa, nec semper lorem quam in massa.
+```
+
+效果可见 [Admonition - Material for MkDocs](https://squidfunk.github.io/mkdocs-material/extensions/admonition/)。
+
+### CodeHilite
+
+CodeHilite 提供代码高亮功能，基于 pygments。
+
+```markdown
+``` python
+import tensorflow as tf
+```
+```
+
+```python
+import tensorflow as tf
+```
