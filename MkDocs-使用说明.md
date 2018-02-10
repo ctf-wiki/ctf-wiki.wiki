@@ -17,4 +17,25 @@ mkdocs --version
 mkdocs, version 0.17.2
 ```
 
-## 
+## 目录配置
+
+在 `mkdocs.yml` 中配置目录。
+
+```yml
+pages:
+- Home: 'index.md'
+- About: 'about.md'
+```
+
+多级目录可如下配置。
+
+```yml
+pages:
+- Home: 'index.md'
+- User Guide:
+    - 'Writing your docs': 'user-guide/writing-your-docs.md'
+    - 'Styling your docs': 'user-guide/styling-your-docs.md'
+- About:
+    - 'License': 'about/license.md'
+    - 'Release Notes': 'about/release-notes.md'
+```
