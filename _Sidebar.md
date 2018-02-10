@@ -3,7 +3,7 @@
 ## Contribution Guide
 
 - [MkDocs 使用说明](https://github.com/ctf-wiki/ctf-wiki/wiki/Mkdocs-使用说明)
-- [Material 主题注意事项](https://github.com/ctf-wiki/ctf-wiki/wiki/Material-主题注意事项)
+- [Material 主题注意事项](https://github.com/ctf-wiki/ctf-wiki/wiki/Material-主题使用说明)
 
 ## Copywriting Guide
 
