@@ -60,7 +60,10 @@ def bubble_sort(items):
 ```
 ````
 
-```python
+可高亮制定行
+
+````markdown
+``` python hl_lines="3 4"
 """ Bubble sort """
 def bubble_sort(items):
     for i in range(len(items)):
@@ -68,3 +71,21 @@ def bubble_sort(items):
             if items[j] > items[j + 1]:
                 items[j], items[j + 1] = items[j + 1], items[j]
 ```
+````
+
+效果可见 [CodeHilite - Material for MkDocs](https://squidfunk.github.io/mkdocs-material/extensions/codehilite/)。
+
+### Arithmatex
+
+支持 MathJax。
+
+```markdown
+$ a + b = c $  # 行内公式（Inline）
+
+# 行间公式（Display）
+$$
+a + b = c
+$$
+```
+
+**更多支持的插件可见 [Extensions](https://squidfunk.github.io/mkdocs-material/extensions/)。**
