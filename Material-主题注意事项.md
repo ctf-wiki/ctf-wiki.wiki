@@ -40,3 +40,31 @@ import tensorflow as tf
 ```python
 import tensorflow as tf
 ```
+
+可以添加行号，在配置文件中开启。
+
+```yml
+markdown_extensions:
+  - codehilite:
+      linenums:true
+```
+
+````markdown
+``` python
+""" Bubble sort """
+def bubble_sort(items):
+    for i in range(len(items)):
+        for j in range(len(items) - 1 - i):
+            if items[j] > items[j + 1]:
+                items[j], items[j + 1] = items[j + 1], items[j]
+```
+````
+
+```python
+""" Bubble sort """
+def bubble_sort(items):
+    for i in range(len(items)):
+        for j in range(len(items) - 1 - i):
+            if items[j] > items[j + 1]:
+                items[j], items[j + 1] = items[j + 1], items[j]
+```
