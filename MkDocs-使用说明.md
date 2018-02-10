@@ -39,3 +39,20 @@ pages:
     - 'License': 'about/license.md'
     - 'Release Notes': 'about/release-notes.md'
 ```
+
+## 文档生成与实时预览
+
+MkDocs 提供静态文件生成和实时预览的功能。
+
+通过 `mkdocs build` 生成静态文件，默认存放在 `site/` 文件夹下。
+
+通过 `mkdocs serve` 进行实时预览。
+
+```shell
+mkdocs serve
+INFO    -  Building documentation...
+INFO    -  Cleaning site directory
+[I 160402 15:50:43 server:271] Serving on http://127.0.0.1:8000
+[I 160402 15:50:43 handlers:58] Start watching changes
+[I 160402 15:50:43 handlers:60] Start detecting changes
+```
