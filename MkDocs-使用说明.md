@@ -49,7 +49,7 @@ MkDocs 提供静态文件生成和实时预览的功能。
 通过 `mkdocs serve` 进行实时预览。
 
 ```shell
-mkdocs serve
+$ mkdocs serve
 INFO    -  Building documentation...
 INFO    -  Cleaning site directory
 [I 160402 15:50:43 server:271] Serving on http://127.0.0.1:8000
