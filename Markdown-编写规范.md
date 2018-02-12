@@ -5,7 +5,7 @@
 - 使用 `.md` 后缀
 - 文件夹、文件名使用小写，单词之间使用连字符 `-` 分隔
 
-  建议使用连字符而非下划线的原因是，搜索引擎会将连字符处理为两个单词，而将下划线看做一个单词。参考 [Google SEO 指南](https://support.google.com/webmasters/answer/76329?hl=zh-Hans)
+  建议使用连字符而非下划线的原因是，搜索引擎会将连字符处理为两个单词，而将下划线看做一个单词。参考 [Google SEO 指南](https://support.google.com/webmasters/answer/76329?hl=zh-Hans)。
 
 - 文档编码使用 UTF-8
 
