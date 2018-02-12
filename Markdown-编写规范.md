@@ -48,7 +48,7 @@
 
 - 需要强调的内容酌情使用 [Admonition 插件](https://github.com/ctf-wiki/ctf-wiki/wiki/Material-%E4%B8%BB%E9%A2%98%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E#admonition)，有 `note`、`abstract`、`info`、`tip`、`success`、`question`、`warning`、`failure`、`danger`、`bug`、`example`、`quote` 多种样式
 
-##列表
+## 列表
 
 ### 有序列表无需编码
 
