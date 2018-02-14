@@ -40,6 +40,36 @@ pages:
     - 'Release Notes': 'about/release-notes.md'
 ```
 
+## 文档写作
+
+### 标题
+
+根据 MkDocs 的要求，文档中至多有一个一级标题 `#`，当没有一级标题时采用目录配置中的标题作为当前页面的一级标题。
+
+更多细节参见 [Markdown 编写规范](https://github.com/ctf-wiki/ctf-wiki/wiki/Markdown-编写规范)。
+
+### 内部超链接
+
+参考 MkDocs 文档 [Internal hyperlinks](http://www.mkdocs.org/user-guide/writing-your-docs/#internal-hyperlinks) 部分。
+
+可以简单地指定 Markdown 文件的相对路径以生成内部超链接。
+
+```markdown
+Please see the [project license](license.md) for further details.
+```
+
+如果引用的文件和当前文件不在同一目录，可以使用相对路径。
+
+```markdown
+Please see the [project license](../about/license.md) for further details.
+```
+
+也可添加锚点直接定位到对应的标题。
+
+```markdown
+Please see the [project license](about.md#license) for further details.
+```
+
 ## 文档生成与实时预览
 
 MkDocs 提供静态文件生成和实时预览的功能。
