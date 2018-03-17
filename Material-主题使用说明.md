@@ -1,4 +1,4 @@
-[Material 主题](https://squidfunk.github.io/mkdocs-material/) 是针对 MdDocs 开发的遵从 Google Material UI 规范的第三方主题。
+[Material 主题](https://squidfunk.github.io/mkdocs-material/) 是针对 MkDocs 开发的遵从 Google Material UI 规范的第三方主题。
 
 Material 主题针对项目文档撰写中的特定语法、功能做了渲染优化；可根据客户端浏览器页面尺寸自动缩放，对PC、移动设备都友好；拥有丰富的页面配色，多达 19 种主体配色和 16 种悬停链接文字配色。
 
