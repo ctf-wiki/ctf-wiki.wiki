@@ -9,7 +9,10 @@
 
 - [中文排版指南](https://github.com/ctf-wiki/ctf-wiki/wiki/中文排版指南)
 - [Markdown 编写规范](https://github.com/ctf-wiki/ctf-wiki/wiki/Markdown-编写规范)
+## Release Aim
 
-## Information
+- [Release 0.1](https://github.com/ctf-wiki/ctf-wiki/wiki/realease0.1)
+
+## Others
 
 - [Change Log](https://github.com/ctf-wiki/ctf-wiki/wiki/Change-Log)
