@@ -11,7 +11,7 @@
 - [Markdown 编写规范](https://github.com/ctf-wiki/ctf-wiki/wiki/Markdown-编写规范)
 ## Release Aim
 
-- [Release 0.1](https://github.com/ctf-wiki/ctf-wiki/wiki/realease0.1)
+- [Aim of Release 0.1](https://github.com/ctf-wiki/ctf-wiki/wiki/Aim-of-Release-0.1)
 
 ## Others
 
