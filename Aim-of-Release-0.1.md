@@ -4,6 +4,13 @@
 
 # Crypto
 
+## 古典密码学
+- [ ] 2018 DEFCON Quals ghettohackers: Throwback
+
+## 现代密码学数学基础
+
+- [ ] 2018 *CTF primitive
+
 ## 随机数生成器
 
 - [ ] lfsr
@@ -29,8 +36,9 @@
 
 ## 非对称密码
 
-- [ ] RSA 简单完善
+- [ ] RSA 简单完善，RSA one bit oracle
 - [ ] 二次剩余问题
+- [ ] 离散对数难题
 
 ## 签名算法
 
