@@ -4,17 +4,12 @@
 
 # Crypto
 
-## 古典密码学
-- [ ] 2018 DEFCON Quals ghettohackers: Throwback
 
 ## 现代密码学数学基础
 
 - [ ] 2018 *CTF primitive
 
-## 随机数生成器
 
-- [ ] lfsr
-- [ ] nflr
 
 ## 流加密
 
@@ -22,8 +17,6 @@
 
 ## 块加密
 
-- [ ] IDEA
-- [ ] DES
 - [ ] AES
 - [ ] 中间相遇攻击
 - [ ] 线性攻击
