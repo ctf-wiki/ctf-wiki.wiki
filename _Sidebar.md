@@ -14,6 +14,7 @@
 - [Aim of Release 0.1](https://github.com/ctf-wiki/ctf-wiki/wiki/Aim-of-Release-0.1)
 
 ## F.A.Q
+- [F.A.Q](https://github.com/ctf-wiki/ctf-wiki/wiki/F.A.Q)
 
 ## Others
 
