@@ -10,6 +10,9 @@
 - [中文排版指南](https://github.com/ctf-wiki/ctf-wiki/wiki/中文排版指南)
 - [Markdown 编写规范](https://github.com/ctf-wiki/ctf-wiki/wiki/Markdown-编写规范)
 
+
+## F.A.Q
+- [F.A.Q](https://github.com/ctf-wiki/ctf-wiki/wiki/F.A.Q)
 ## Information
 
 - [Change Log](https://github.com/ctf-wiki/ctf-wiki/wiki/Change-Log)
