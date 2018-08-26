@@ -1,5 +1,3 @@
-# F.A.Q.
-
 ## 目录在哪
 
 网站显示内容的目录结构在项目根目录下的 [mkdocs.yml](https://github.com/24OI/OI-wiki/blob/master/mkdocs.yml#L17) 文件中。
