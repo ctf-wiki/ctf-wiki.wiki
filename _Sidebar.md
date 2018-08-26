@@ -13,6 +13,8 @@
 
 - [Aim of Release 0.1](https://github.com/ctf-wiki/ctf-wiki/wiki/Aim-of-Release-0.1)
 
+## F.A.Q
+
 ## Others
 
 - [Change Log](https://github.com/ctf-wiki/ctf-wiki/wiki/Change-Log)
