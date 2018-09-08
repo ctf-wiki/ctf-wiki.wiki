@@ -6,13 +6,13 @@
 
 - 在对应页面右上方有一个编辑按钮，点击之后会跳转到 Github 上对应文件的位置。
 
-- 可以自行阅读目录 [(mkdocs.yml)](https://github.com/24OI/OI-wiki/blob/master/mkdocs.yml#L17) 查找文件位置。
+- 可以自行阅读目录 [mkdocs.yml](https://github.com/ctf-wiki/ctf-wiki/blob/master/mkdocs.yml) 查找文件位置。
 - 由于 wiki 的内容尽量层次化，因此亦可以根据对应 topic 的类型，寻找对应的文件。
 
 ## 如何添加一个 topic
 
 1. 可以开一个 Issue，注明希望能添加的内容
-2. 可以开一个 Pull Request，在目录 [(mkdocs.yml)](https://github.com/24OI/OI-wiki/blob/master/mkdocs.yml#L17) 中加上新的 topic，并在 [docs](https://github.com/24OI/OI-wiki/tree/master/docs) 文件夹下对应位置创建一个空的 `.md` 文件。
+2. 可以开一个 Pull Request，在目录 [mkdocs.yml](https://github.com/ctf-wiki/ctf-wiki/blob/master/mkdocs.yml) 中加上新的 topic，并在 [docs](https://github.com/ctf-wiki/ctf-wiki/tree/master/docs) 文件夹下对应位置创建一个空的 `.md` 文件。
 
 ## commit message 怎么写
 
