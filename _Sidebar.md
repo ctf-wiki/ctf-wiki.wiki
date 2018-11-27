@@ -3,6 +3,7 @@
 
 ## Contribution Guide
 
+- [Contribution Guide](https://github.com/ctf-wiki/ctf-wiki/wiki/Contributing-Guide)
 ## Mkdocs Usage
 
 - [MkDocs 使用说明](https://github.com/ctf-wiki/ctf-wiki/wiki/Mkdocs-使用说明)
