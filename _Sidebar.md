@@ -1,6 +1,3 @@
-## Getting Started
-
-
 ## Contribution Guide
 
 - [Contribution Guide](https://github.com/ctf-wiki/ctf-wiki/wiki/Contributing-Guide)
