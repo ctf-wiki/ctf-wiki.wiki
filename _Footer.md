@@ -1,1 +1,1 @@
-Copyright &copy; 2016 - 2018 [CTF Wiki Team](https://github.com/ctf-wiki/)
+Copyright &copy; 2016 - 2019 [CTF Wiki Team](https://github.com/ctf-wiki/)
