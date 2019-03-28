@@ -1,93 +1,96 @@
+# Basic
+
+For every aspect
+
+1. Try to add interestring challange to [projects](https://github.com/ctf-wiki/ctf-wiki/projects) after CTF participated.
+2. Try to add some basic materials about every aspect. 
+
 # Misc
 
-- [ ] 二维码
+- [ ] QR Code
+- [ ] Bash Tricks
+- [ ] USB packet
 
 # Crypto
 
+## Stream Cipher
 
-## 现代密码学数学基础
-
-- [ ] 2018 *CTF primitive
-
-
-
-## 流加密
-
+- [ ] LCG
+- [ ] LFSR and NLFR
 - [ ] RC4
 
-## 块加密
+## Block Cipher
 
 - [ ] AES
-- [ ] 中间相遇攻击
-- [ ] 线性攻击
+    - [ ] Fault Attack
+    - [ ] Integral attack
+- [ ] Linear Attack
 
-## 块加密模式
+## Block Cipher mode
 
 - [ ] CBC
 - [ ] CTR mode
 
-## 非对称密码
+## Public Key
 
-- [ ] 二次剩余问题
-
-## 签名算法
-
-- [ ] 2018 DEFCON Quals Official
+- [ ] Some Interestring RSA
+- [ ] Quadratic Residuosity
 
 ## Hash
 
-- [ ] md5
-- [ ] sha1
+- [ ] MD5 Collision
 
-## 杂
-
-- [ ] 2018 *CTF primitive
+- [ ] SHA1 Collision
 
 # Web
 
+- [ ] Find people to do this part! 
+- [ ] Some Basic Materials.
+
 # Reverse
 
-
-# Android
-
-构建基本模块。。。
+- [ ] ?
 
 # Pwn
 
-## Heap
+- [ ] 
+
+## Glibc
+
+### Glibc Heap
 
 - [ ] House of Lore
 - [ ] House of Rabbit
 - [ ] House of Roman
 - [ ] Large Bin exploit
-- [ ] Tcache 利用
+- [ ] Tcache Exploit
 - [ ] Heap fengshui
 - [ ] Heap Spray
+
+### Glibc fancy exploit
+
+- [ ] tls
+- [ ] exit
 
 ## Linux Kernel
 
 - [ ] double fetch
 - [ ] sandbox
-  - [ ] seccomp
-  - [ ] chroot
+    - [ ] seccomp
+    - [ ] chroot
 
-## 杂
+## Defense
 
-- [ ] Linux 中基本防护机制
-  - [ ] 用户态
-  - [ ] 内核态
-- [ ] Pwn 题目基本部署
-- [ ] IO_FILE 基本完善完毕。
-- [ ] 类型混淆
-- [ ] 花式 shellcode
+- [ ] User mode
+- [ ] Kernel mode
 
-# Executable
+## Misc
 
-链接加载继续介绍。。
+- [ ] how to deploy Pwn challenge
+- [ ] IO_FILE
+- [ ] shellcode
 
-# Neural Network
+# Others
 
-# Block Chain
-
-# 其他
-尝试介绍 CTF 中的合适的工具，转型向 CVE，即将 CTF 技巧实践到实际漏洞中。
+1. Try to introduce tools in CTF.
+2. Try to move towards to real vulnerability.
