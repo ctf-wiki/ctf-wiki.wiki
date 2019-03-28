@@ -9,6 +9,6 @@
     - English
 - Aim of 2019
     - [中文版](https://github.com/ctf-wiki/ctf-wiki/wiki/Aim-of-Release-0.1)
-    - [English Version](1)
+    - [English Version](https://github.com/ctf-wiki/ctf-wiki/wiki/English-Version-of-Aim-of-2019)
 - [F.A.Q](https://github.com/ctf-wiki/ctf-wiki/wiki/F.A.Q)
 - [Change Log](https://github.com/ctf-wiki/ctf-wiki/wiki/Change-Log)
