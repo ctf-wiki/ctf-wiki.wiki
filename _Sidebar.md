@@ -1,6 +1,6 @@
 - Contribution Guide
     - [中文](https://github.com/ctf-wiki/ctf-wiki/wiki/%E4%B8%AD%E6%96%87%E8%B4%A1%E7%8C%AE%E6%8C%87%E5%8D%97)
-    - English
+    - [English](https://github.com/ctf-wiki/ctf-wiki/wiki/Contribution-Guide)
 - Writing Guide
     - [中文](https://github.com/ctf-wiki/ctf-wiki/wiki/中文排版指南)
     - English
