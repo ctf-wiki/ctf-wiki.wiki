@@ -1,13 +1,12 @@
-
-
-- 中文
-    - [Contribution Guide](https://github.com/ctf-wiki/ctf-wiki/wiki/Contributing-Guide)
-    - Mkdocs Usage
-        - [MkDocs 使用说明](https://github.com/ctf-wiki/ctf-wiki/wiki/Mkdocs-使用说明)
-        - [Material 使用说明](https://github.com/ctf-wiki/ctf-wiki/wiki/Material-主题使用说明)
-    - Writing Guide
-        - [中文排版指南](https://github.com/ctf-wiki/ctf-wiki/wiki/中文排版指南)
-        - [Markdown 规范](https://github.com/ctf-wiki/ctf-wiki/wiki/Markdown-编写规范)
-    - [Aim of 2019](https://github.com/ctf-wiki/ctf-wiki/wiki/Aim-of-Release-0.1)
-    - [F.A.Q](https://github.com/ctf-wiki/ctf-wiki/wiki/F.A.Q)
+- Contribution Guide
+    - [中文](https://github.com/ctf-wiki/ctf-wiki/wiki/Contributing-Guide)
+    - English
+- Writing Guide
+    - [中文](https://github.com/ctf-wiki/ctf-wiki/wiki/中文排版指南)
+    - English
+- Markdown
+    - [中文](https://github.com/ctf-wiki/ctf-wiki/wiki/Markdown-编写规范)
+    - English
+- [Aim of 2019](https://github.com/ctf-wiki/ctf-wiki/wiki/Aim-of-Release-0.1)
+- [F.A.Q](https://github.com/ctf-wiki/ctf-wiki/wiki/F.A.Q)
 - [Change Log](https://github.com/ctf-wiki/ctf-wiki/wiki/Change-Log)
