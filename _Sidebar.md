@@ -7,6 +7,8 @@
 - Markdown
     - [中文](https://github.com/ctf-wiki/ctf-wiki/wiki/Markdown-编写规范)
     - English
-- [Aim of 2019](https://github.com/ctf-wiki/ctf-wiki/wiki/Aim-of-Release-0.1)
+- Aim of 2019
+    - [中文版](https://github.com/ctf-wiki/ctf-wiki/wiki/Aim-of-Release-0.1)
+    - [English Version](1)
 - [F.A.Q](https://github.com/ctf-wiki/ctf-wiki/wiki/F.A.Q)
 - [Change Log](https://github.com/ctf-wiki/ctf-wiki/wiki/Change-Log)
