@@ -10,7 +10,7 @@
 
 # 交流方式
 
-本项目主要使用 Issue 与 Bearychat 进行交流沟通。Berrychat 的团队名为 [CTF-Wiki](https://ctf-wiki.bearychat.com)，欢迎申请加入，申请时请注明申请理由。
+本项目主要使用 Issue 与 Slack 进行交流沟通。Slack 的团队名为 [CTF-Wiki](https://join.slack.com/t/ctf-wiki/shared_invite/enQtNTkwNDg5NDUzNzAzLWExOTRhZTE0ZTMzYjVlNDk5OGI3ZDA1NmQyZjE4NWRlMGU3NjEwM2Y2ZTliMTg4Njg1MjliNWRhNTk2ZmY0NmI)，欢迎加入。
 
 # 贡献方式
 
@@ -83,6 +83,6 @@
 
 对于每类要编写的内容，对应的文档应该存储在合适的目录下
 
-- figure， 存储文档介绍时所使用的图片。需要注意的是，图片要放在本地文件夹，尽量避免引用外链。目前由于 mkdocs 升级到了 1.0 版本，图片可以使用相对路径，我们推荐使用相对路径 `./figure`， 更加清晰易懂。
+- figure，存储文档介绍时所使用的图片。需要注意的是，图片要放在本地文件夹，避免引用外链。我们推荐使用相对路径 `./figure` 来索引图片。
 - **文件名请务必都小写，以 `-` 分割， 如 `file-name`**
 - 对于文中使用的例子，请单独存放在 [ctf-challenges](https://github.com/ctf-wiki/ctf-challenges) 仓库对应目录中，虽然确实看起来比较麻烦，但是为了使得两者尽可能分开以及清晰，还希望可以忍受一下（如果有好的建议，欢迎提出）。
