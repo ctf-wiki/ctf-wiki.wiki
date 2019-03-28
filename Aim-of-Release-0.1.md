@@ -53,7 +53,6 @@ For every aspect
 
 # Pwn
 
-- [ ] 
 
 ## Glibc
 
