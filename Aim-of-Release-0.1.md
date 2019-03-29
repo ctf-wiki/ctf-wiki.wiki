@@ -53,7 +53,6 @@ For every aspect
 
 # Pwn
 
-
 ## Glibc
 
 ### Glibc Heap
@@ -74,11 +73,12 @@ For every aspect
 ## Linux Kernel
 
 - [ ] double fetch
-- [ ] sandbox
-    - [ ] seccomp
-    - [ ] chroot
 
-## Defense
+## Sandbox
+- [ ] seccomp
+- [ ] chroot
+
+## Mitigation
 
 - [ ] User mode
 - [ ] Kernel mode
