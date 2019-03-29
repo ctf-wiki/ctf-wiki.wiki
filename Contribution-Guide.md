@@ -1,3 +1,15 @@
+Table of Contents
+=================
+
+   * [Started](#started)
+   * [Communication](#communication)
+   * [How to contribute](#how-to-contribute)
+   * [Document requirements](#document-requirements)
+      * [Document's Content](#documents-content)
+      * [Document's Rationality](#documents-rationality)
+      * [Document's Storage Format](#documents-storage-format)
+
+
 # Started
 It requires not so much abilities to contributing to CTF Wiki. The key is liking open source, spending time doing it, and sharing with others.
 
