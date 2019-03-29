@@ -9,7 +9,7 @@ Be sure to read this section before start contributing.
 
 # Communication
 
-This project mainly uses Issue and Slack to communicate. Slack's workspace name is [CTF-Wiki] (https://join.slack.com/t/ctf-wiki/shared_invite/enQtNTkwNDg5NDUzNzAzLWExOTRhZTE0ZTMzYjVlNDk5OGI3ZDA1NmQyZjE4NWRlMGU3NjEwM2Y2ZTliMTg4Njg1MjliNWRhNTk2ZmY0NmI), welcome join it.
+This project mainly uses Issue and Slack to communicate. Slack's workspace name is [CTF-Wiki](https://join.slack.com/t/ctf-wiki/shared_invite/enQtNTkwNDg5NDUzNzAzLWExOTRhZTE0ZTMzYjVlNDk5OGI3ZDA1NmQyZjE4NWRlMGU3NjEwM2Y2ZTliMTg4Njg1MjliNWRhNTk2ZmY0NmI), welcome join it.
 
 
 
