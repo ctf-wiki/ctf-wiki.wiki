@@ -1,69 +1,69 @@
 Table of Contents
 =================
 
-   * [Started](#started)
-   * [Communication](#communication)
-   * [How to contribute](#how-to-contribute)
-   * [Document requirements](#document-requirements)
-      * [Document's Content](#documents-content)
-      * [Document's Rationality](#documents-rationality)
-      * [Document's Storage Format](#documents-storage-format)
+- [Get started](#get-started)
+- [Communication](#communication)
+- [How to contribute](#how-to-contribute)
+- [Document requirements](#document-requirements)
+  * [Content format](#content-format)
+  * [Content structure](#content-structure)
+  * [File name and file path](#file-name-and-file-path)
 
 
-# Started
-It requires not so much abilities to contributing to CTF Wiki. The key is liking open source, spending time doing it, and sharing with others.
+# Get started
+You don't have to become a sophisticated CTFer before contributing to CTF Wiki. If you are enthusiastic about open source, and you enjoy sharing your piece of knowledge on CTF Wiki, please don't hesitate to join us.
 
-When you beginning maintaining CTF Wiki, there are no assigned tasks. Just do what you want.
+When you maintain CTF Wiki, no one will assign tasks to you. Feel free to commit when you find something imperfect.
 
-If you find that somewhere is not well written, you can discuss with the author and make it a more reasonable structure.
+If you find that somewhere is not well-written, you can discuss with the author and make it a more reasonable structure.
 
-Be sure to read this section before start contributing.
+**Be sure to go over this guide before contributing. **
+
 
 # Communication
 
-This project mainly uses Issue and Slack to communicate. Slack's workspace name is [CTF-Wiki](https://join.slack.com/t/ctf-wiki/shared_invite/enQtNTkwNDg5NDUzNzAzLWExOTRhZTE0ZTMzYjVlNDk5OGI3ZDA1NmQyZjE4NWRlMGU3NjEwM2Y2ZTliMTg4Njg1MjliNWRhNTk2ZmY0NmI), welcome join it.
+You can use Issue page to report and discuss. Besides, we have a Slack workspace [CTF-Wiki](https://join.slack.com/t/ctf-wiki/shared_invite/enQtNTkwNDg5NDUzNzAzLWExOTRhZTE0ZTMzYjVlNDk5OGI3ZDA1NmQyZjE4NWRlMGU3NjEwM2Y2ZTliMTg4Njg1MjliNWRhNTk2ZmY0NmI). Welcome to join us.
 
 
 
 # How to contribute
 
-See https://akrabat.com/the-beginners-guide-to-contributing-to-a-github-project/ .
-
+If you're familiar with contributing a Github Project, You can directly jump to next section. Otherwise, please take a look at https://akrabat.com/the-beginners-guide-to-contributing-to-a-github-project/ .
 
 
 # Document requirements
 
-When you intend to contribute something, you should try to make sure
+When you intend to contribute something, you should assure
 
-- Document's content
-- Document's rationality
-- Document's storage format
+- Content format
+- Content structure
+- File name and file path
 
-meets following requirements.
+meet the following requirements.
 
-## Document's Content
+## Content format
 
 To be disscussed.
 
-Basic
+Basic requirements
 
-- It may be considered to automatically generate a sequence number for the paragraph title later, so we do not recommend adding a sequence number to the paragraph title.
-- As we placed the challenge mentioned in the doc in the `ctf-challenge` repository reasonably, so we don't need to include a link to the title in the documentation. Moreover, the challenge's location may move at any time, fixing the link is a very time consuming task.
+- In the future, it may be considered to automatically generate a sequence number for every paragraph title, so we recommend **no** sequence number for paragraph titles.
+- As the challenges mentioned in the doc are placed in the `ctf-challenge` repository in order, we don't need to include a link to the challenge in the documentation. Moreover, every time the challenge's location in the repository changes, the challenge link also changes. Therefore, fixing the challenge link is a time-consuming and annoying task.
 
-## Document's Rationality
+## Content structure
 
-The so-called rationality means that the **content** must have the following characteristics
+The content must have the following characteristics
 
-- From shallow to deep, the difficulty of content should be gradual.
-- Logic, every part should include the following content
+- From easy to hard, the difficulty of content should be gradual.
+- Logical, every part should contain the following items
   - Principle, explaining the principle corresponding to this content.
   - Examples, give 1 to 2 typical examples.
   - Exercises, give 1 to 2 typical exercises.
 
-## Document's Storage Format
+## File name and file path
 
 Document should be stored in the appropriate directory.
 
-- figure. It should be noted that the image should be placed in a local folder.we  should avoid referencing the outer url. We recommend using a relative path `./figure` to index images.
-- **File names must be lowercase, separated by `-`, such as `file-name`**.
+- Figure. Please note that the image should be placed in a local folder. We should avoid referencing image from other websites. We recommend using a relative path `./figure` to reference the image.
+- **File names must be lowercase, separated by `-`, e.g. `file-name`**.
 - Regardless of the example or the exercise, the corresponding attachments should be stored in the corresponding directory in the `ctf-challenge` repository.
