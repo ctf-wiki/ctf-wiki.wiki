@@ -17,12 +17,12 @@ When you maintain CTF Wiki, no one will assign tasks to you. Feel free to commit
 
 If you find that somewhere is not well-written, you can discuss with the author and make it a more reasonable structure.
 
-**Be sure to go over this guide before contributing. **
+**Be sure to go over this guide before contributing.**
 
 
 # Communication
 
-You can use Issue page to report and discuss. Besides, we have a Slack workspace [CTF-Wiki](https://join.slack.com/t/ctf-wiki/shared_invite/enQtNTkwNDg5NDUzNzAzLWExOTRhZTE0ZTMzYjVlNDk5OGI3ZDA1NmQyZjE4NWRlMGU3NjEwM2Y2ZTliMTg4Njg1MjliNWRhNTk2ZmY0NmI). Welcome to join us.
+You can use Issue page to report and discuss. Besides, we have a Slack workspace [CTF-Wiki](https://join.slack.com/t/ctf-wiki/shared_invite/enQtNTkwNDg5NDUzNzAzLTQ3YTliNzI5OGNhM2NmNzI3NTU0YWRlNWFkY2EzYTExN2Y3ZjRkNzYzYmRhNDNlYmY5YTVmNjNhYjliZDgyNTY). Welcome to join us.
 
 
 
@@ -43,7 +43,7 @@ meet the following requirements.
 
 ## Content format
 
-To be disscussed.
+To be discussed.
 
 Basic requirements
 
